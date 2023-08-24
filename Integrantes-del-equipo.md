@@ -2,8 +2,6 @@
 Welcome to the ParkNinja wiki! <br>
 **Nombre del Grupo**:<br>
 JAF <br>
-**Nombre del proyecto**: <br>
-ParkNinja <br>
 **Integrantes**: <br>
 * Julián Andres Eduardo Arana <br> 
 <a href='https://postimg.cc/9RD3f49q' target='_blank'><img src='https://i.postimg.cc/9RD3f49q/Captura-de-pantalla-2023-08-24-074115.png' border='0' alt='Captura-de-pantalla-2023-08-24-074115'/></a> <br>
