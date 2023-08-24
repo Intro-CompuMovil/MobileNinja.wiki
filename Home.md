@@ -29,4 +29,5 @@ Estudiante 6 semestre ingeniería de sistemas <br>
 
 
 **Diagrama de clases inicial**: <br>
+<a href='https://postimg.cc/GBLtkJTv' target='_blank'><img src='https://i.postimg.cc/zfWhYxJ2/Captura-de-pantalla-2023-08-23-205906.png' border='0' alt='Captura-de-pantalla-2023-08-23-205906'/></a> <br>
 **Pantallas iniciales de ParkNinja**: <br>
