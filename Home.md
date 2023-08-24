@@ -13,7 +13,7 @@ Estudiante 4-5 semestre de ingeniera de sistemas <br>
 **Diagrama de casos de uso inicial**: <br>
 <a href='https://postimg.cc/4nmq7brh' target='_blank'><img src='https://i.postimg.cc/wxVprw2F/Blank-diagram-3.png' border='0' alt='Blank-diagram-3'/></a> <br>
 **Historias de usuario iniciales**: <br>
-[url=https://postimg.cc/JG5BJgDT][img]https://i.postimg.cc/JG5BJgDT/Captura-de-pantalla-2023-08-23-203908.png[/img][/url]
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/8PqB8g1V/Captura-de-pantalla-2023-08-23-203908.png" alt="Captura-de-pantalla-2023-08-23-203908"/></a><br/><br/>
 
 **Diagrama de clases inicial**: <br>
 **Pantallas iniciales de ParkNinja**: <br>
