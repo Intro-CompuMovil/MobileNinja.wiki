@@ -1,5 +1,7 @@
 # **DOCUMENTACIÓN SOBRE EL PROYECTO**
-Welcome to the ParkNinja wiki! <br>
+## Welcome to the ParkNinja wiki! <br>
+**Nombre del proyecto**: <br>
+ParkNinja <br>
 **Diagrama de casos de uso inicial**: <br>
 <a href='https://postimg.cc/64hztMCK' target='_blank'><img src='https://i.postimg.cc/64hztMCK/Blank-diagram-4.png' border='0' alt='Blank-diagram-4'/></a><br>
 **Historias de usuario iniciales**: <br>
