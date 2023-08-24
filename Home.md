@@ -1,3 +1,10 @@
 Welcome to the MobileNinja wiki! <br>
-Nombre del Grupo:
-JAF
+**Nombre del Grupo**:<br>
+JAF <br>
+**Nombre del proyecto**: <br>
+MobileNinja <br>
+**Integrantes**: <br>
+Julian Arana <br> 
+![image](https://github.com/Intro-CompuMovil/MobileNinja/assets/104783793/09ea08a2-6cbb-49c8-b3c0-120d2b5db2b8) <br>
+Estudiante 6 semestre ingenieria de sistemas 
+
