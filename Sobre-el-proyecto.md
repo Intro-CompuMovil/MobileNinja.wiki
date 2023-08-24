@@ -14,3 +14,14 @@
 **Diagrama de clases inicial**: <br>
 <a href='https://postimg.cc/GBLtkJTv' target='_blank'><img src='https://i.postimg.cc/zfWhYxJ2/Captura-de-pantalla-2023-08-23-205906.png' border='0' alt='Captura-de-pantalla-2023-08-23-205906'/></a> <br>
 **Pantallas iniciales de ParkNinja**: <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/2SDczKRf/Captura-de-pantalla-2023-08-24-090443.png" alt="Captura-de-pantalla-2023-08-24-090443"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/RhJff4tb/Captura-de-pantalla-2023-08-24-090508.png" alt="Captura-de-pantalla-2023-08-24-090508"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/v84SXnLC/Captura-de-pantalla-2023-08-24-090527.png" alt="Captura-de-pantalla-2023-08-24-090527"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/dDMCjpmQ/Captura-de-pantalla-2023-08-24-090544.png" alt="Captura-de-pantalla-2023-08-24-090544"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/NGZCn0dF/Captura-de-pantalla-2023-08-24-090602.png" alt="Captura-de-pantalla-2023-08-24-090602"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/HxxbYQkm/Captura-de-pantalla-2023-08-24-090617.png" alt="Captura-de-pantalla-2023-08-24-090617"/></a><br/><br/> <br>
+<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/Y9sYhhvW/Captura-de-pantalla-2023-08-24-090653.png" alt="Captura-de-pantalla-2023-08-24-090653"/></a><br/><br/> <br>
+
+
+
+
