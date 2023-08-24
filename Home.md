@@ -12,7 +12,7 @@ Angie Valentina León Gonzalez<br>
 Estudiante 4-5 semestre de ingeniería de sistemas <br>
 Felibe Bolivar Mancilla<br>
 <a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/8zpX5rFb/359744668-1289029061728324-6632861211893766852-n.jpg' border='0' alt='359744668-1289029061728324-6632861211893766852-n'/></a> <br>
-Estudiante 6 semestre ingeniería de sistemas
+Estudiante 6 semestre ingeniería de sistemas <br>
 **Diagrama de casos de uso inicial**: <br>
 <a href='https://postimg.cc/4nmq7brh' target='_blank'><img src='https://i.postimg.cc/wxVprw2F/Blank-diagram-3.png' border='0' alt='Blank-diagram-3'/></a> <br>
 **Historias de usuario iniciales**: <br>
