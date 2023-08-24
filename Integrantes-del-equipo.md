@@ -5,7 +5,7 @@ JAF <br>
 ParkNinja <br>
 **Integrantes**: <br>
 * Julián Andres Eduardo Arana <br> 
-![image](https://github.com/Intro-CompuMovil/MobileNinja/assets/104783793/09ea08a2-6cbb-49c8-b3c0-120d2b5db2b8) <br>
+<a href='https://postimg.cc/9RD3f49q' target='_blank'><img src='https://i.postimg.cc/9RD3f49q/Captura-de-pantalla-2023-08-24-074115.png' border='0' alt='Captura-de-pantalla-2023-08-24-074115'/></a> <br>
 Estudiante 6 semestre ingeniería de sistemas, 19 años de edad <br>
 * Angie Valentina León Gonzalez<br> 
 <a href='https://postimg.cc/WhJMw92D' target='_blank'><img src='https://i.postimg.cc/WhJMw92D/Whats-App-Image-2023-08-23-at-8-28-05-PM.jpg' border='0' alt='Whats-App-Image-2023-08-23-at-8-28-05-PM'/></a> <br>
