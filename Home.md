@@ -18,7 +18,6 @@ Estudiante 4-5 semestre de ingeniera de sistemas <br>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/cH4f7scf/Captura-de-pantalla-2023-08-23-204020-copia.png" alt="Captura-de-pantalla-2023-08-23-204020-copia"/></a><br/><br/>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/wBkhstD6/Captura-de-pantalla-2023-08-23-204046.png" alt="Captura-de-pantalla-2023-08-23-204046"/></a><br/><br/>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/28qFXSNw/Captura-de-pantalla-2023-08-23-204111.png" alt="Captura-de-pantalla-2023-08-23-204111"/></a><br/><br/>
-<a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/8kXmHr9c/Captura-de-pantalla-2023-08-23-204111-copia.png" alt="Captura-de-pantalla-2023-08-23-204111-copia"/></a><br/><br/>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/262Fgq5H/Captura-de-pantalla-2023-08-23-204304.png" alt="Captura-de-pantalla-2023-08-23-204304"/></a><br/><br/>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/sxx9zVQ3/Captura-de-pantalla-2023-08-23-204338.png" alt="Captura-de-pantalla-2023-08-23-204338"/></a><br/><br/>
 <a href="https://postimages.org/" target="_blank"><img src="https://i.postimg.cc/MTWms0zM/Captura-de-pantalla-2023-08-23-204415.png" alt="Captura-de-pantalla-2023-08-23-204415"/></a><br/><br/>
