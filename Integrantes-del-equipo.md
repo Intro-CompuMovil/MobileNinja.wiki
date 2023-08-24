@@ -1,3 +1,4 @@
+# Información sobre integrantes
 Welcome to the ParkNinja wiki! <br>
 **Nombre del Grupo**:<br>
 JAF <br>
