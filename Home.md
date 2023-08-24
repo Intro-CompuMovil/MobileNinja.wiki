@@ -9,8 +9,10 @@ Julian Arana <br>
 Estudiante 6 semestre ingenieria de sistemas, 19 años de edad <br>
 Valentina León <br> 
 <a href='https://postimg.cc/Th65hCyt' target='_blank'><img src='https://i.postimg.cc/sfBY6L3C/Whats-App-Image-2023-08-23-at-8-28-05-PM.jpg' border='0' alt='Whats-App-Image-2023-08-23-at-8-28-05-PM'/></a> <br>
-Estudiante 4-5 semestre de ingeniera de sistemas 
+Estudiante 4-5 semestre de ingeniera de sistemas <br>
 **Diagrama de casos de uso inicial**: <br>
+<a href='https://postimg.cc/4nmq7brh' target='_blank'><img src='https://i.postimg.cc/wxVprw2F/Blank-diagram-3.png' border='0' alt='Blank-diagram-3'/></a> <br>
 **Historias de usuario iniciales**: <br>
+
 **Diagrama de clases inicial**: <br>
 **Pantallas iniciales de ParkNinja**: <br>
