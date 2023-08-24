@@ -1,4 +1,4 @@
-Welcome to the MobileNinja wiki! <br>
+Welcome to the ParkNinja wiki! <br>
 **Nombre del Grupo**:<br>
 JAF <br>
 **Nombre del proyecto**: <br>
